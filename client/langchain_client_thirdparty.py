@@ -8,8 +8,8 @@ async def main():
         {
             "data_fetch_mcp_stdio": {
                 "transport": "stdio",
-                "command": r"/home/arya/sandbox/mcpexploration/.venv/bin/python",
-                "args": [r"/home/arya/sandbox/mcpexploration/server/mcpserver.py"]
+                "command": r"/home/arya/repo/mcpexploration/.venv/bin/python",
+                "args": [r"/home/arya/repo/mcpexploration/server/mcpserver.py"]
             },
             "data_fetch_mcp_http":{
                 "transport": "streamable-http",
@@ -19,6 +19,11 @@ async def main():
                 "transport": "stdio",
                 "command": "uvx",
                 "args": ["duckduckgo-mcp-server"]
+            },
+            "agentic_terminal_mcp_stdio":{
+                "transport": "stdio",
+                "command": "uvx",
+                "args": ["--from", "agentic_terminal_arya", "agentic_terminal"]
             }
         }
     )
