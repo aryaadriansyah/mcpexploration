@@ -21,4 +21,4 @@ COPY . .
 ENV PATH="/root/.local/bin:${PATH}"
 
 #run the gateway using the module path
-CMD ["python", "-u", "app/gateway.py"]
+CMD ["python", "-u", "app/mcpgateway.py"]
